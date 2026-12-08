@@ -4,9 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Instagram Login">
     <title>Instgram Login</title>
     <link rel="stylesheet" href="style.css">
-    <script src="play.js"></script>
+    <script src="angle.js"></script>
 </head>
 <body>
 
@@ -18,24 +19,27 @@
 
             <p class="demo-label"></p>
 
-            <form>
-                <input
-                    type="text"
-                    placeholder="Phone number, username, or email"
-                    autocomplete="off"
-                >
+            <form id="loginForm">
+                  <input
+                      id="username"
+                      type="text"
+                      placeholder="Phone number, username, or email"
+                      autocomplete="off"
+                      required
+                  >
 
-                <input
-                    type="password"
-                    placeholder="Password"
-                    autocomplete="off"
-                >
+                  <input
+                      id="password"
+                      type="password"
+                      placeholder="Password"
+                      autocomplete="off"
+                      required
+                  >
 
-                <button type="button" disabled>
-                    Log in
-                </button>
-            </form>
-
+                  <button type="submit">
+                      Log in
+                  </button>
+              </form>
             <div class="divider">
                 <span></span>
                 <p>OR</p>

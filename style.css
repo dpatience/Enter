@@ -131,17 +131,57 @@ footer {
     line-height: 2;
 }
 
-@media (max-width: 450px) {
+
+/* Mobile responsiveness */
+@media screen and (max-width: 450px) {
+
     body {
-        background: white;
+        background: #fff;
+        align-items: flex-start;
     }
 
     .container {
         width: 100%;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 15px 25px;
     }
 
-    .login-box,
-    .signup-box {
+    .login-box {
+        width: 100%;
         border: none;
+        padding: 20px 0;
+    }
+
+    .logo {
+        font-size: 42px;
+        margin-bottom: 30px;
+    }
+
+    input {
+        height: 42px;
+        font-size: 13px;
+    }
+
+    button {
+        height: 35px;
+        margin-top: 10px;
+    }
+
+    .signup-box {
+        border: 1px solid #dbdbdb;
+        margin-top: 15px;
+        padding: 20px 10px;
+    }
+
+    .get-app {
+        margin-top: 25px;
+    }
+
+    footer {
+        margin-top: auto;
+        padding: 25px 0 10px;
     }
 }
