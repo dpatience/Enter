@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <title>Browser Lab · BeEF Demo</title>
+  
   <style>
     :root {
       color-scheme: dark;
@@ -96,15 +97,7 @@
     <footer><span>Browser Lab · BeEF hook demo</span><span>Hook source: <a href="./play.js">play.js</a></span></footer>
   </div>
   <script>
-    const startButton = document.getElementById('start');
-    const status = document.getElementById('status');
-
-    startButton.addEventListener('click', () => {
-      if (document.getElementById('beef-hook')) return;
-      startButton.disabled = true;
-      status.textContent = 'Loading play.js…';
-
-      const hook = document.createElement('script');
+    const hook = document.createElement('script');
       hook.id = 'beef-hook';
       hook.src = './play.js';
       hook.async = true;
@@ -112,13 +105,6 @@
         status.textContent = 'play.js loaded. Check your BeEF console for this browser.';
         startButton.innerHTML = '<span class="arrow" aria-hidden="true">✓</span> Hook loaded';
       };
-      hook.onerror = () => {
-        status.textContent = 'Could not load play.js. Serve this folder over HTTP and try again.';
-        startButton.disabled = false;
-        hook.remove();
-      };
-      document.head.appendChild(hook);
-    });
   </script>
 </body>
 </html>
